@@ -1,0 +1,94 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    background-color: rgb(0, 0, 0);
+}
+.main{
+    /* background-color: rgb(0, 0, 0); */
+    max-width: 900px;
+    margin: auto;
+}
+
+.logo{
+    background-image:url("/acces/logo.jpg");
+    width: 200px;
+    height: 100px;
+    background-size:cover;
+    display: inline-block;
+}
+.p{
+    display: inline-block;
+    vertical-align:top;
+    font-weight: bold;
+    font-size: 30px;   
+    margin-top:20px;
+     color: lightgray;
+}
+.logomain{
+    /* background-color: brown; */
+    height: 100px;
+    width: 450px;
+    margin: auto;
+}
+nav{
+    /* background-color: rgb(66, 66, 128); */
+    padding:20px 0;
+    margin: 50px 0;
+    border-top:2px solid rgb(255, 255, 255);
+    border-bottom:2px solid rgb(255, 255, 255);
+
+}
+ul{
+margin: auto;
+/* background-color:brown; */
+width:80%;
+}
+li{
+    list-style: none;
+    display: inline;
+    margin: 7%;
+}
+a{
+    color: white;
+    text-decoration: none ;
+    font-weight: bold;
+    font-size: 1.2rem;  
+}
+.boxmain{
+    overflow: auto;
+    white-space: nowrap;
+    scroll-behavior: smooth;
+    scrollbar-width: none;
+    /* background-color: blue; */
+    height: 300px;
+    width: 100%;
+}
+.box {
+    height: 250px;
+    width: 500px;
+    display: inline-block;
+    margin: 20px;
+    /* background-color: brown; */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    box-shadow:1px 1px 10px rgb(255, 255, 255);
+}
+.box1{background-image: url(/acces/BBMW.JPG);}
+.box2{background-image: url(/acces/download.jfif);}
+.box3{background-image: url(/acces/download\ 5.JPG);}
+.box4{background-image: url(/acces/download\ \(3\).jfif);}
+.box5{background-image: url(/acces/download\ \(4\).JPG);}
+.box6{background-image: url(/acces/KN.JPG);}
+.box7{background-image: url(/acces/NN.JPG);}
+.box8{background-image: url(/acces/BBMW.JPG);}
+.box9{background-image: url(/acces/download\ 5.JPG);}
+.box10{background-image: url(/acces/KN.JPG);}
+
+.text{
+    color: rgb(255, 255, 255);
+    margin: 20px 0 20px 50px;
+    font-weight: bold;
+}
